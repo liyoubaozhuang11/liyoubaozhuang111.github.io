@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>柳州利友包装 - 专业纸箱包装生产厂家</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome 图标 -->
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  <!-- 配置自定义主题 -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#165DFF',    // 主色调：专业蓝（包装企业信任色）
+            secondary: '#FF7D00',  // 辅助色：活力橙（视觉亮点）
+            neutral: '#F5F7FA',    // 浅灰背景
+            dark: '#333333'        // 深灰文字
+          },
+          fontFamily: {
+            inter: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style type="text/tailwindcss">
+    @layer utilities {
+      .content-auto {
+        content-visibility: auto;
+      }
+      .nav-shadow {
+        box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+      }
+      .card-hover {
+        @apply transition-all duration-300 hover:scale-105 hover:shadow-lg;
+      }
+      .btn-primary {
+        @apply bg-primary text-white px-6 py-3 rounded-lg font-medium hover:bg-primary/90 transition-all;
+      }
+      .btn-secondary {
+        @apply bg-white text-primary border-2 border-primary px-6 py-3 rounded-lg font-medium hover:bg-primary/5 transition-all;
+      }
+    }
+  </style>
+</head>
+<body class="font-inter text-dark bg-white">
+  <!-- 顶部导航栏 - 滚动固定 -->
+  <header id="navbar" class="fixed w-full top-0 left-0 z-50 bg-white transition-all duration-300">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <!-- Logo + 网站名称 -->
+        <a href="#" class="flex items-center gap-2">
+          <i class="fa fa-cube text-2xl text-primary"></i>
+          <span class="text-xl md:text-2xl font-bold text-primary">柳州利友包装</span>
+        </a>
+
+        <!-- 桌面端导航菜单 -->
+        <nav class="hidden md:flex items-center gap-6">
+          <a href="#home" class="font-medium hover:text-primary transition-colors">首页</a>
+          <a href="#category" class="font-medium hover:text-primary transition-colors">产品分类</a>
+          <a href="#product" class="font-medium hover:text-primary transition-colors">热门产品</a>
+          <a href="#about" class="font-medium hover:text-primary transition-colors">关于我们</a>
+          <a href="#contact" class="font-medium hover:text-primary transition-colors">联系我们</a>
+        </nav>
+
+        <!-- 联系按钮 -->
+        <div class="hidden md:block">
+          <a href="#contact" class="btn-primary">立即咨询</a>
+        </div>
+
+        <!-- 移动端菜单按钮 -->
+        <button id="menuBtn" class="md:hidden text-2xl text-dark">
+          <i class="fa fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- 移动端下拉菜单 -->
+    <div id="mobileMenu" class="md:hidden hidden bg-white nav-shadow">
+      <div class="container mx-auto px-4 py-3 flex flex-col gap-3">
+        <a href="#home" class="py-2 hover:text-primary transition-colors">首页</a>
+        <a href="#category" class="py-2 hover:text-primary transition-colors">产品分类</a>
+        <a href="#product" class="py-2 hover:text-primary transition-colors">热门产品</a>
+        <a href="#about" class="py-2 hover:text-primary transition-colors">关于我们</a>
+        <a href="#contact" class="py-2 hover:text-primary transition-colors">联系我们</a>
+        <a href="#contact" class="btn-primary text-center mt-2">立即咨询</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero 首页横幅 -->
+  <section id="home" class="pt-24 md:pt-32 pb-16 md:pb-24 bg-gradient-to-r from-primary/90 to-primary">
+    <div class="container mx-auto px-4 md:px-6 text-center text-white">
+      <h1 class="text-[clamp(2rem,5vw,3.5rem)] font-bold leading-tight mb-4">
+        专业定制各类包装纸箱
+      </h1>
+      <p class="text-lg md:text-xl opacity-90 mb-8 max-w-2xl mx-auto">
+        柳州利友包装 | 11大品类包装一站式采购，厂家直供，品质保障，按需定制
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#category" class="btn-secondary">查看产品</a>
+        <a href="#contact" class="btn-primary bg-white text-primary hover:bg-neutral">立即定制</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品分类专区 【11个类目核心展示】 -->
+  <section id="category" class="py-16 bg-neutral">
+    <div class="container mx-auto px-4 md:px-6 text-center">
+      <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold mb-2">产品分类</h2>
+      <p class="text-gray-600 mb-12 max-w-xl mx-auto">11大核心品类，满足您所有包装需求，支持来图来样定制</p>
+      
+      <!-- 11个分类卡片网格 -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6">
+        <!-- 1. 平口箱 -->
+        <div class="bg-white rounded-xl p-6 card-hover">
+          <i class="fa fa-box text-4xl text-primary mb-4"></i>
+          <h3 class="text-lg font-semibold mb-2">平口箱</h3>
+          <p class="text-sm text-gray-500">通用运输纸箱，坚固耐用</p>
+        </div>
+        <!-- 2. 天地盒 -->
+        <div class="bg-white rounded-xl p-6 card-hover">
+          <i class="fa fa-boxes text-4xl text-primary mb-4"></i>
+          <h3 class="text-lg font-semibold mb-2">天地盒</h3>
+          <p class="text-sm text-gray-500">上下盖礼盒，高端包装首选</p>
+        </div>
+        <!-- 3. 飞机盒 -->
+        <div class="bg-white rounded-xl p-6 card-hover">
+          <i class="fa fa-box-open text-4xl text-primary mb-4"></i>
+          <h3 class="text-lg font-semibold mb-2">飞机盒</h3>
+          <p class="text-sm text-gray-500">折叠快递盒，打包便捷高效</p>
+        </div>
+        <!-- 4. 手提袋 -->
+        <div class="bg-white rounded-xl p-6 card-hover">
+          <i class="fa fa-shopping-bag text-4xl text-primary mb-4"></i>
+          <h3 class="text-lg font-semibold mb-2">手提袋</h3>
+          <p class="text-sm text-gray-500">纸质手提袋，品牌宣传专用</p>
+        </div>
+        <!-- 5. 黄板箱 -->
+        <div class="bg-white rounded-xl p-6 card-hover">
+          <i class="fa fa-box text-4xl text-primary mb-4"></i>
+          <h3 class="text-lg font-semibold mb-2">黄板箱</h3>
+          <p class="text-sm text-gray-500">加厚黄板纸箱，物流专用</p>
+        </div>
+        <!-- 6. 前盖箱 -->
+        <div class="bg-white rounded-xl p-6 card-hover">
+          <i class="fa fa-box text-4xl text-primary mb-4"></i>
+          <h3 class="text-lg font-semibold mb-2">前盖箱</h3>
+          <p class="text-sm text-gray-500">前开式设计，存取方便</p>
+        </div>
+        <!-- 7. 彩箱 -->
+        <div class="bg-white rounded-xl p-6 card-hover">
+          <i class="fa fa-box-alt text-4xl text-primary mb-4"></i>
+          <h3 class="text-lg font-semibold mb-2">彩箱</h3>
+          <p class="text-sm text-gray-500">彩色印刷纸箱，品牌定制包装</p>
+        </div>
+        <!-- 8. 白板箱 -->
+        <div class="bg-white rounded-xl p-6 card-hover">
+          <i class="fa fa-box text-4xl text-primary mb-4"></i>
+          <h3 class="text-lg font-semibold mb-2">白板箱</h3>
+          <p class="text-sm text-gray-500">白色面板纸箱，印刷清晰</p>
+        </div>
+        <!-- 9. 彩盒 -->
+        <div class="bg-white rounded-xl p-6 card-hover">
+          <i class="fa fa-gift text-4xl text-primary mb-4"></i>
+          <h3 class="text-lg font-semibold mb-2">彩盒</h3>
+          <p class="text-sm text-gray-500">彩色礼品盒，精致包装</p>
+        </div>
+        <!-- 10. 腰封 -->
+        <div class="bg-white rounded-xl p-6 card-hover">
+          <i class="fa fa-ribbon text-4xl text-primary mb-4"></i>
+          <h3 class="text-lg font-semibold mb-2">腰封</h3>
+          <p class="text-sm text-gray-500">包装腰封，提升产品档次</p>
+        </div>
+        <!-- 11. 蛋糕盒 -->
+        <div class="bg-white rounded-xl p-6 card-hover">
+          <i class="fa fa-birthday-cake text-4xl text-primary mb-4"></i>
+          <h3 class="text-lg font-semibold mb-2">蛋糕盒</h3>
+          <p class="text-sm text-gray-500">食品级蛋糕盒，安全美观</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热门产品展示 -->
+  <section id="product" class="py-16">
+    <div class="container mx-auto px-4 md:px-6 text-center">
+      <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold mb-2">热门产品</h2>
+      <p class="text-gray-600 mb-12">厂家直供，支持定制尺寸/印刷/材质</p>
+      
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- 产品卡片1 -->
+        <div class="bg-white rounded-xl overflow-hidden shadow-sm card-hover">
+          <img src="https://picsum.photos/600/400?random=1" alt="平口箱" class="w-full h-56 object-cover">
+          <div class="p-5 text-left">
+            <h3 class="text-lg font-semibold mb-1">通用平口纸箱</h3>
+            <p class="text-sm text-gray-500 mb-3">加厚材质，适用于物流、仓储、运输</p>
+            <a href="#contact" class="text-primary font-medium hover:underline">立即咨询 <i class="fa fa-arrow-right ml-1"></i></a>
+          </div>
+        </div>
+        <!-- 产品卡片2 -->
+        <div class="bg-white rounded-xl overflow-hidden shadow-sm card-hover">
+          <img src="https://picsum.photos/600/400?random=2" alt="飞机盒" class="w-full h-56 object-cover">
+          <div class="p-5 text-left">
+            <h3 class="text-lg font-semibold mb-1">折叠飞机盒</h3>
+            <p class="text-sm text-gray-500 mb-3">快递专用，折叠设计，节省空间</p>
+            <a href="#contact" class="text-primary font-medium hover:underline">立即咨询 <i class="fa fa-arrow-right ml-1"></i></a>
+          </div>
+        </div>
+        <!-- 产品卡片3 -->
+        <div class="bg-white rounded-xl overflow-hidden shadow-sm card-hover">
+          <img src="https://picsum.photos/600/400?random=3" alt="彩箱" class="w-full h-56 object-cover">
+          <div class="p-5 text-left">
+            <h3 class="text-lg font-semibold mb-1">品牌彩箱定制</h3>
+            <p class="text-sm text-gray-500 mb-3">高清印刷，提升品牌形象</p>
+            <a href="#contact" class="text-primary font-medium hover:underline">立即咨询 <i class="fa fa-arrow-right ml-1"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 企业优势 -->
+  <section class="py-16 bg-primary/5">
+    <div class="container mx-auto px-4 md:px-6 text-center">
+      <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold mb-2">我们的优势</h2>
+      <p class="text-gray-600 mb-12">10年包装生产经验，为您提供一站式解决方案</p>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6">
+          <i class="fa fa-check-circle text-4xl text-primary mb-4"></i>
+          <h3 class="text-lg font-semibold mb-2">厂家直供</h3>
+          <p class="text-gray-600">无中间商，价格更实惠</p>
+        </div>
+        <div class="p-6">
+          <i class="fa fa-cogs text-4xl text-primary mb-4"></i>
+          <h3 class="text-lg font-semibold mb-2">按需定制</h3>
+          <p class="text-gray-600">尺寸/材质/印刷均可定制</p>
+        </div>
+        <div class="p-6">
+          <i class="fa fa-truck text-4xl text-primary mb-4"></i>
+          <h3 class="text-lg font-semibold mb-2">快速发货</h3>
+          <p class="text-gray-600">现货充足，定制周期短</p>
+        </div>
+        <div class="p-6">
+          <i class="fa fa-headphones text-4xl text-primary mb-4"></i>
+          <h3 class="text-lg font-semibold mb-2">完善售后</h3>
+          <p class="text-gray-600">一对一服务，售后无忧</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于我们 -->
+  <section id="about" class="py-16">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="flex flex-col lg:flex-row items-center gap-10">
+        <div class="lg:w-1/2">
+          <img src="https://picsum.photos/800/500?random=10" alt="工厂实力" class="w-full rounded-xl shadow-md">
+        </div>
+        <div class="lg:w-1/2 text-left">
+          <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold mb-4">关于柳州利友包装</h2>
+          <p class="text-gray-600 mb-4 leading-relaxed">
+            柳州利友包装是一家专业生产各类包装制品的企业，拥有先进的生产设备和专业的技术团队。
+          </p>
+          <p class="text-gray-600 mb-6 leading-relaxed">
+            主营平口箱、天地盒、飞机盒、手提袋、蛋糕盒等11大品类包装产品，广泛应用于食品、电商、礼品、工业等领域。我们始终坚持品质至上、客户第一的理念，为客户提供高性价比的包装解决方案。
+          </p>
+          <a href="#contact" class="btn-primary">了解更多</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系我们 -->
+  <section id="contact" class="py-16 bg-neutral">
+    <div class="container mx-auto px-4 md:px-6 text-center">
+      <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold mb-2">联系我们</h2>
+      <p class="text-gray-600 mb-12">欢迎来电咨询，来图定制，我们将竭诚为您服务</p>
+      
+      <div class="max-w-xl mx-auto bg-white rounded-xl p-8 shadow-sm">
+        <form class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <input type="text" placeholder="您的姓名" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-primary">
+            <input type="tel" placeholder="联系电话" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-primary">
+          </div>
+          <input type="text" placeholder="产品需求（如：平口箱 定制尺寸）" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-primary">
+          <textarea rows="4" placeholder="留言详情" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-primary"></textarea>
+          <button type="submit" class="btn-primary w-full">提交咨询</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="bg-dark text-white py-10">
+    <div class="container mx-auto px-4 md:px-6 text-center">
+      <div class="flex items-center justify-center gap-2 mb-4">
+        <i class="fa fa-cube text-2xl text-primary"></i>
+        <span class="text-xl font-bold">柳州利友包装</span>
+      </div>
+      <p class="text-gray-400 mb-6">专业包装生产厂家 | 11大品类 一站式定制</p>
+      <div class="flex justify-center gap-6 mb-6">
+        <a href="#" class="text-gray-400 hover:text-primary transition-colors"><i class="fa fa-phone"></i> 138-XXXX-XXXX</a>
+        <a href="#" class="text-gray-400 hover:text-primary transition-colors"><i class="fa fa-map-marker"></i> 柳州XX工业园区</a>
+      </div>
+      <p class="text-gray-500 text-sm">© 2025 柳州利友包装有限公司 版权所有</p>
+    </div>
+  </footer>
+
+  <!-- JS 交互 -->
+  <script>
+    // 导航栏滚动效果
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add('nav-shadow');
+      } else {
+        navbar.classList.remove('nav-shadow');
+      }
+    });
+
+    // 移动端菜单切换
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      // 切换图标
+      const icon = menuBtn.querySelector('i');
+      icon.classList.toggle('fa-bars');
+      icon.classList.toggle('fa-times');
+    });
+
+    // 平滑滚动
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        window.scrollTo({
+          top: target.offsetTop - 80,
+          behavior: 'smooth'
+        });
+        // 关闭移动端菜单
+        mobileMenu.classList.add('hidden');
+        menuBtn.querySelector('i').classList.remove('fa-times');
+        menuBtn.querySelector('i').classList.add('fa-bars');
+      });
+    });
+  </script>
+</body>
+</html>
